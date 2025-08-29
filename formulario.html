@@ -1,0 +1,116 @@
+<!Doctype html>
+<html>
+<head>
+	<title>Formulario web</title>
+	<meta charset="utf-8">
+</head>
+<body bgcolor="lightyellow">
+<br>
+<br>
+<br>
+<form action="mostrar-datos.php" method="get">
+<table width="400px" align="center" cellspacing="0" border="1">
+	<tr height="40px">
+		<td>Campo</td><td>Elemento HTML</td>
+	</tr>
+	<tr height="40px">
+		<td>Nombre</td>
+		<td><input type="text" name="nombre" id="nombre" placeholder="Nombre" size="" required autofocus></td>
+	</tr>
+	<tr height="40px">
+		<td>Contraseña</td>
+		<td><input type="password" value="1234" name="clave" id="" ></td>
+	</tr>
+	<tr height="40px">
+		<td>Edad:</td>
+		<td><input type="number" name="" id="" size="5px" maxlength=2></td>
+	</tr>
+	<tr height="50px">
+		<td>Color favorito</td>
+		<td><input type="color"></td>
+	</tr>
+	<tr>
+	<tr height="40px">
+		<td>Fecha de nacimiento:</td>
+		<td><input type="date"></td>
+	</tr>
+	<tr height="40px">
+		<td>Profesion:</td>
+		<td>
+			<select name="profes" id="profes" required>
+				<option value="" selected>-Seleccione-</option>
+				<option value="1">Ingeniero</option>
+				<option value="2">Comerciante</option>
+				<option value="3">Licenciado</option>
+				<option value="4">Contador</option>
+			</select>
+		</td>
+	</tr>
+	<tr height="40px">
+		<td>Genero:</td>
+		<td>
+			<input type="radio" name="gen" value="masc">Masculino
+			&nbsp;&nbsp;
+			<input type="radio" name="gen" value="fem">Femenino
+		</td>
+	</tr>
+	
+	<tr height="100px">
+		<td>Pasatiempos:</td>
+		<td>
+			<input type="checkbox" name="pas[]" value="1">Lectura
+			<input type="checkbox" name="pas[]" value="2">
+			Caminar
+			<br>
+			<input type="checkbox" name="pas[]" value="2">
+			Pintar
+			<input type="checkbox" name="pas[]" value="4">
+			Musica
+			<br>
+			<input type="checkbox" name="pas[]" value="5">
+			Bailar
+			<input type="checkbox" name="pas[]" value="6">
+			Basketbol
+		</td>
+	</tr>
+	<tr height="50px">
+		<td>Correo electronico</td>
+		<td><input type="email" name="correo" required></td>
+	</tr>
+	
+	<tr height="50px">
+		<td>Telefono personal:</td>
+		<td><input type="tel" name="" minlength="11" maxlength="11" required></td>
+	</tr>
+	<tr height="50px">
+		<td>Mes Actual</td><td><input type="month"></td>
+	</tr>
+	<tr height="50px">
+		<td>Su opinion:</td>
+		<td>
+			<input type="range" name="rango" min="1" max="3" list="lista-rango"> 
+			<datalist id="lista-rango"> 
+				<option value="1" label="Malo"></option> 
+				<option value="2" label="Regular"></option> 
+				<option value="3" label="Bueno"></option>
+			</datalist>
+		</td>
+	</tr>
+	<tr height="50px">
+		<td>Foto:</td><td><input type="file"></td>
+	</tr>
+	<tr height="50px">
+		<td>Foto2:</td><td><input type="image" src="uno2.png"></td>
+	</tr>
+	<tr height="50px">
+		<td>&nbsp;</td><td>&nbsp;</td>
+	</tr>
+	<tr>
+		<td align="center"><input type="submit" name="boton" value="Enviar"></td>
+		<td><input type="reset" name="boton" value="Limpiar"></td>
+	</tr>
+</table>
+</form>
+
+</body>
+</html>
